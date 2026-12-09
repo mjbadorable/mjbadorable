@@ -69,7 +69,7 @@
 
 | Pillar | Focus | What Gets Delivered |
 | :--- | :--- | :--- |
-| **01 // Build it once.** | Resilient Web & EdTech Tools | Production TypeScript/Next.js apps like **Mastersoft Grade Encoding Assistant**, **OMR Grade Engine**, **Collab Workspace**, and real-time **Convex** budget trackers. |
+| **01 // Build it once.** | Resilient Web & EdTech Tools | Production TypeScript/Next.js apps: **[VERITAS (OMR Grade Engine)](https://github.com/mjbadorable/omr-grade-engine)**, **[Collab Workspace](https://github.com/mjbadorable/collab-workspace)**, **[Mastersoft Grade Encoding Assistant](https://github.com/mjbadorable/Mastersoft-Grade-Encoding-Assistant)**, **[Gold's Gym Iloilo](https://github.com/mjbadorable/goldsgym-iloilo-website)**, and real-time **Convex** budget trackers. |
 | **02 // Run it reliably.** | Academic & Operational Systems | Clean UAT validation, SOP guides, LMS/ERP workflow support, and **Vitest**-backed automated testing that prevents regressions in live environments. |
 | **03 // Automate & Protect.** | Deterministic AI Workflows | **Activepieces**, **n8n**, and **Claude API** pipelines built with strict guardrails—automating repetitive work while keeping humans in control. |
 
